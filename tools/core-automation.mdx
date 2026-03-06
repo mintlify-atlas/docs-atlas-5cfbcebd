@@ -405,3 +405,34 @@ Wait for text to appear or disappear or a specified time to pass.
 <Note>
   You must provide either `time`, `text`, or `textGone`. The tool will wait until the condition is met or timeout occurs.
 </Note>
+
+---
+
+## Browser Installation
+
+### browser_install
+
+Install the browser specified in the configuration.
+
+**Description**: Installs the browser executable required for Playwright. Call this if you encounter an error about the browser not being installed.
+
+**Parameters**: None
+
+**Read-only**: No
+
+**Usage**:
+
+```json
+{
+  "tool": "browser_install",
+  "arguments": {}
+}
+```
+
+<Note>
+  This tool installs the browser specified by the `--browser` flag or in the configuration file. If no browser is specified, it installs Chromium by default.
+</Note>
+
+<Tip>
+  Most MCP clients will automatically install the browser on first use, but you can use this tool if installation fails or if you need to reinstall.
+</Tip>
