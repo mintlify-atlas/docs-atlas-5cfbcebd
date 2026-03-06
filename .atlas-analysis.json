@@ -1,0 +1,102 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "Playwright MCP",
+  "projectDescription": "A Model Context Protocol (MCP) server that provides browser automation capabilities using Playwright through structured accessibility snapshots.",
+  "theme": "palm",
+  "primaryColor": "#cb0404",
+  "lightColor": "#f3d2d2",
+  "darkColor": "#e37b84",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/mcp-overview",
+              "concepts/browser-automation",
+              "concepts/accessibility-snapshots"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/configuration",
+              "guides/user-profiles",
+              "guides/initial-state",
+              "guides/browser-extension",
+              "guides/security",
+              "guides/docker",
+              "guides/programmatic-usage"
+            ]
+          },
+          {
+            "group": "Tools Reference",
+            "pages": [
+              "tools/overview",
+              "tools/core-automation",
+              "tools/tab-management",
+              "tools/coordinate-based",
+              "tools/pdf-generation",
+              "tools/test-assertions"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "API",
+            "pages": [
+              "api/overview",
+              "api/create-connection",
+              "api/configuration",
+              "api/capabilities"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Fast and lightweight browser automation using accessibility trees",
+    "LLM-friendly structured data without vision models",
+    "Deterministic tool application avoiding screenshot ambiguity",
+    "Support for multiple MCP clients (VS Code, Cursor, Claude Desktop, etc.)",
+    "Comprehensive browser automation tools (click, type, navigate, evaluate)",
+    "Advanced capabilities: PDF generation, coordinate-based interactions, test assertions",
+    "Flexible configuration with persistent or isolated profiles",
+    "Docker support for headless deployment",
+    "Browser extension for connecting to existing browser sessions",
+    "Programmatic API for custom integrations"
+  ],
+  "publicApiSurface": [
+    "createConnection(config?, contextGetter?)",
+    "browser_navigate",
+    "browser_snapshot",
+    "browser_click",
+    "browser_type",
+    "browser_evaluate",
+    "browser_fill_form",
+    "browser_take_screenshot",
+    "browser_console_messages",
+    "browser_network_requests",
+    "browser_tabs",
+    "browser_close",
+    "browser_pdf_save",
+    "browser_verify_element_visible",
+    "browser_run_code",
+    "Config interface",
+    "ToolCapability type"
+  ]
+}
